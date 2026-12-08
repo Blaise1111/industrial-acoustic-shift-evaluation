@@ -13,7 +13,7 @@ from .stats_and_calib import (
 )
 
 REPORTS = ("p1_ranking_and_significance", "p1_fewshot_recalibration",
-           "p1_selective_review_eddi_cost", "p1_error_audit_and_band_rules")
+           "p1_selective_review_cost", "p1_error_audit_and_band_rules")
 
 
 def ranking_table(ledger, config):

@@ -41,7 +41,3 @@ The [prepublication validation record](audit_outputs/prepublish_validation.json)
 - **New measurements** · This phase used saved clip scores.
 - **Offline recomputation** · Two machines, six sections, 1,620 frozen-policy scenario rows and 24 target-threshold comparisons.
 - **Unverified** · Real human review accuracy and external industrial prevalence. Source assumptions and benchmark test rates cannot establish either.
-
-## Application evidence copy for review
-
-I audited how a source-calibrated acoustic detector transfers across Fan and Valve sections and evaluated a selective-review policy against a matched randomized baseline. I recomputed costs and separated automatic detection, review workload and final system recall using the frozen public clip ledgers. In Fan section 00 the same policy implied 18% review at the stated prevalence but routed 27% of the test sample, so a 20% budget decision depended on its denominator. The result is post-hoc benchmark evidence under assumed review accuracy. The definitions and inputs are recorded in [review_scenarios.csv](audit_outputs/acoustic/review_scenarios.csv). The publication link will be updated after this local branch is reviewed.
